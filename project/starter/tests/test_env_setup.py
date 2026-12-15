@@ -58,7 +58,7 @@ def test_default_google_model_is_set():
     assert len(DEFAULT_GOOGLE_MODEL) > 0, \
         "DEFAULT_GOOGLE_MODEL cannot be empty"
     assert DEFAULT_GOOGLE_MODEL.startswith("gemini-"), \
-        f"DEFAULT_GOOGLE_MODEL should be a Gemini model (e.g., 'gemini-2.5-flash'), got '{DEFAULT_GOOGLE_MODEL}'"
+        f"DEFAULT_GOOGLE_MODEL should be a Gemini model (e.g., 'gemini-2.5-flash-lite'), got '{DEFAULT_GOOGLE_MODEL}'"
 
 
 # External model connectivity test
